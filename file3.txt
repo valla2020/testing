@@ -1,4 +1,4 @@
-wow +ne line 
+delete first line
 repiat 6
 456
 789.

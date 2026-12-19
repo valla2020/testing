@@ -1,3 +1,4 @@
+wow +ne line 
 repiat 6
 456
 789.
